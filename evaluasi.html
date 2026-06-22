@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluasi Fiqh - Fiqh Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Desain CSS yang konsisten dengan halaman sebelumnya */
+        :root {
+            --warna-utama: #004d40;
+            --warna-aksen: #d4af37;
+            --warna-latar: #f4f6f6;
+            --warna-teks: #2c3e50;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--warna-latar); color: var(--warna-teks); line-height: 1.6; }
+
+        header {
+            background-color: var(--warna-utama);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo h1 { color: white; font-size: 24px; font-weight: 700; }
+        .logo span { color: var(--warna-aksen); }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: #e0f2f1; text-decoration: none; font-weight: 600; transition: 0.3s; }
+        nav ul li a:hover, nav ul li a.aktif { color: var(--warna-aksen); }
+
+        /* Wadah Kuis */
+        .wadah-kuis {
+            max-width: 700px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .judul-kuis {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 20px;
+        }
+        .judul-kuis h2 { color: var(--warna-utama); font-size: 28px; }
+
+        .soal-box {
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: #f8fafc;
+            border-radius: 8px;
+            border-left: 4px solid var(--warna-aksen);
+        }
+
+        .soal-box p { font-weight: 600; margin-bottom: 15px; color: var(--warna-utama); }
+        
+        .pilihan {
+            display: block;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+        
+        .pilihan input { margin-right: 10px; }
+
+        .btn-submit {
+            display: block;
+            width: 100%;
+            background-color: var(--warna-utama);
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover { background-color: #00251a; }
+
+        /* Kotak Hasil (Awalnya Disembunyikan) */
+        #hasil-kuis {
+            display: none;
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .lulus { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .gagal { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+
+        footer { background-color: #00251a; color: #b2dfdb; text-align: center; padding: 20px; margin-top: 60px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><h1>Fiqh<span>Digital</span></h1></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="materi.html">Materi Pembelajaran</a></li>
+                <li><a href="evaluasi.html" class="aktif">Evaluasi Kuis</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="wadah-kuis">
+        <div class="judul-kuis">
+            <h2>Uji Pemahaman Muamalah</h2>
+            <p>Pilih jawaban yang paling tepat berdasarkan kajian materi sebelumnya.</p>
+        </div>
+
+        <form id="formKuis">
+            <div class="soal-box">
+                <p>1. Apa hukum asal dari kegiatan muamalah (transaksi ekonomi) dalam Islam?</p>
+                <label class="pilihan"><input type="radio" name="q1" value="salah"> Wajib</label>
+                <label class="pilihan"><input type="radio" name="q1" value="salah"> Sunnah</label>
+                <label class="pilihan"><input type="radio" name="q1" value="benar"> Mubah (Boleh)</label>
+                <label class="pilihan"><input type="radio" name="q1" value="salah"> Makruh</label>
+            </div>
+
+            <div class="soal-box">
+                <p>2. Dalam e-commerce, rukun Sighat (Ijab dan Qabul) secara uruf modern dapat terwakili oleh tindakan apa?</p>
+                <label class="pilihan"><input type="radio" name="q2" value="benar"> Menekan tombol "Checkout" atau "Beli Sekarang"</label>
+                <label class="pilihan"><input type="radio" name="q2" value="salah"> Menulis komentar di produk</label>
+                <label class="pilihan"><input type="radio" name="q2" value="salah"> Melihat foto produk</label>
+                <label class="pilihan"><input type="radio" name="q2" value="salah"> Menyimpan barang ke keranjang (Wishlist)</label>
+            </div>
+
+            <div class="soal-box">
+                <p>3. Mengapa praktik ulasan palsu (fake reviews) diharamkan dalam tinjauan fiqh kontemporer?</p>
+                <label class="pilihan"><input type="radio" name="q3" value="salah"> Karena merugikan pihak ekspedisi</label>
+                <label class="pilihan"><input type="radio" name="q3" value="salah"> Karena mengandung unsur riba</label>
+                <label class="pilihan"><input type="radio" name="q3" value="benar"> Karena termasuk Ghisy (penipuan) yang memanipulasi pembeli lain</label>
+                <label class="pilihan"><input type="radio" name="q3" value="salah"> Karena membuat server e-commerce penuh</label>
+            </div>
+
+            <button type="button" class="btn-submit" onclick="hitungSkor()">Kirim Jawaban & Lihat Skor</button>
+        </form>
+
+        <div id="hasil-kuis"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Fiqh Digital - Disusun oleh Ahmad Nuzul Miftakhul Arifin.</p>
+    </footer>
+
+    <script>
+        function hitungSkor() {
+            let skor = 0;
+            const totalSoal = 3;
+            
+            // Mengambil jawaban dari form
+            const q1 = document.querySelector('input[name="q1"]:checked');
+            const q2 = document.querySelector('input[name="q2"]:checked');
+            const q3 = document.querySelector('input[name="q3"]:checked');
+
+            // Validasi apakah semua soal sudah diisi
+            if (!q1 || !q2 || !q3) {
+                alert("Harap jawab semua pertanyaan terlebih dahulu sebelum mengirim!");
+                return;
+            }
+
+            // Menghitung poin
+            if (q1.value === "benar") skor += 33.3;
+            if (q2.value === "benar") skor += 33.3;
+            if (q3.value === "benar") skor += 33.4; // Dibulatkan jadi 100
+
+            // Menampilkan hasil
+            const kotakHasil = document.getElementById("hasil-kuis");
+            kotakHasil.style.display = "block";
+            
+            if (skor > 60) {
+                kotakHasil.className = "lulus";
+                kotakHasil.innerHTML = "Alhamdulillah! Skor Anda: " + Math.round(skor) + " <br> Pemahaman Anda mengenai Fiqh Muamalah sudah sangat baik.";
+            } else {
+                kotakHasil.className = "gagal";
+                kotakHasil.innerHTML = "Skor Anda: " + Math.round(skor) + " <br> Silakan pelajari kembali modul materi untuk memperdalam pemahaman.";
+            }
+        }
+    </script>
+
+</body>
+</html>

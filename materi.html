@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Kajian Fiqh - Fiqh Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --warna-utama: #004d40;
+            --warna-aksen: #d4af37;
+            --warna-latar: #f4f6f6;
+            --warna-teks: #2c3e50;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--warna-latar); color: var(--warna-teks); line-height: 1.8; }
+
+        header {
+            background-color: var(--warna-utama);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo h1 { color: white; font-size: 24px; font-weight: 700; }
+        .logo span { color: var(--warna-aksen); }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: #e0f2f1; text-decoration: none; font-weight: 600; transition: 0.3s; }
+        nav ul li a:hover, nav ul li a.aktif { color: var(--warna-aksen); }
+
+        .wadah-materi {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .judul-materi {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .judul-materi h2 { color: var(--warna-utama); font-size: 32px; margin-bottom: 10px; line-height: 1.3; }
+        .judul-materi p { color: #7f8c8d; font-style: italic; }
+
+        .isi-materi h3 { color: var(--warna-utama); margin: 30px 0 15px 0; font-size: 22px; }
+        .isi-materi p { margin-bottom: 20px; text-align: justify; }
+        
+        .ayat-box {
+            text-align: center;
+            font-size: 24px;
+            margin: 20px 0;
+            color: var(--warna-utama);
+            font-weight: 600;
+        }
+
+        .terjemahan {
+            text-align: center;
+            font-style: italic;
+            margin-bottom: 20px;
+            color: #555;
+        }
+        
+        .kotak-catatan {
+            background-color: #e8f5e9;
+            border-left: 5px solid var(--warna-utama);
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        ul.list-materi {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        ul.list-materi li {
+            margin-bottom: 10px;
+        }
+
+        footer { background-color: #00251a; color: #b2dfdb; text-align: center; padding: 20px; margin-top: 60px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><h1>Fiqh<span>Digital</span></h1></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="materi.html" class="aktif">Materi Pembelajaran</a></li>
+                <li><a href="evaluasi.html">Evaluasi Kuis</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="wadah-materi">
+        <div class="judul-materi">
+            <h2>Fiqh Muamalah Kontemporer: <br>Tinjauan Syariah pada Transaksi Digital</h2>
+            <p>Disusun untuk bahan diskusi dan pendalaman materi sivitas akademika</p>
+        </div>
+
+        <div class="isi-materi">
+            <h3>A. Pendahuluan dan Landasan Hukum</h3>
+            <p>Perkembangan Teknologi Informasi dan Komunikasi (TIK) telah mengubah paradigma transaksi ekonomi masyarakat secara masif. Pasar fisik kini beralih menjadi <em>marketplace</em> digital. Dalam Islam, hukum asal dari kegiatan muamalah (transaksi ekonomi) adalah <strong>mubah (boleh)</strong>, selama tidak ada dalil yang mengharamkannya (seperti unsur riba, gharar/ketidakpastian, dan maysir/perjudian).</p>
+            
+            <div class="ayat-box">
+                وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا
+            </div>
+            <div class="terjemahan">
+                "...Allah telah menghalalkan jual beli dan mengharamkan riba..." <br>(QS. Al-Baqarah: 275)
+            </div>
+
+            <h3>B. Rukun Jual Beli dalam Konteks Digital</h3>
+            <p>Secara klasik, ulama mazhab Syafi'i menetapkan rukun jual beli yang harus terpenuhi agar transaksi dianggap sah. Berikut adalah adaptasinya dalam <em>e-commerce</em>:</p>
+            <ul class="list-materi">
+                <li><strong>Al-Muta'aqidain (Penjual dan Pembeli):</strong> Diwakili oleh akun pengguna yang telah terverifikasi di platform digital.</li>
+                <li><strong>Ma'qud 'Alaih (Barang/Jasa dan Harga):</strong> Barang dipresentasikan melalui foto, video, dan deskripsi produk yang detail untuk menghindari <em>gharar</em> (penipuan/ketidakjelasan).</li>
+                <li><strong>Sighat (Ijab dan Qabul):</strong> Tidak lagi harus diucapkan secara lisan. Menekan tombol "Beli Sekarang" atau "Checkout" dan membayarnya sudah dihitung sebagai bentuk ijab qabul yang sah secara <em>uruf</em> (kebiasaan masyarakat modern).</li>
+            </ul>
+
+            <div class="kotak-catatan">
+                <strong>Studi Kasus: Sistem Affiliate dan Dropship</strong> <br>
+                Banyak mahasiswa kini menjalankan bisnis <em>Affiliate</em> atau <em>Dropship</em>. Dalam tinjauan Fiqh, sistem Affiliate sering disamakan dengan akad <strong>Samsarah (Makelar/Perantara)</strong>, di mana pemasar berhak mendapat <em>ujrah</em> (komisi) atas jasanya mempromosikan barang. Praktik ini halal dengan syarat barang yang dipromosikan bukan barang haram dan persentase komisi sudah disepakati secara transparan di awal.
+            </div>
+
+            <h3>C. Titik Kritis yang Harus Diwaspadai</h3>
+            <p>Meskipun memudahkan, transaksi digital menyimpan beberapa potensi pelanggaran syariat yang harus dihindari oleh seorang Muslim yang berakhlak:</p>
+            <ul class="list-materi">
+                <li><strong>Ulasan Palsu (Fake Reviews):</strong> Termasuk dalam kategori <em>Ghisy</em> (penipuan) yang diharamkan, karena memanipulasi persepsi pembeli lain.</li>
+                <li><strong>Fitur Paylater:</strong> Jika terdapat denda keterlambatan yang bersifat persentase berbunga, mayoritas ulama kontemporer mengkategorikannya sebagai <em>Riba Nasi'ah</em>.</li>
+            </ul>
+
+            <h3>D. Kesimpulan</h3>
+            <p>Hukum Islam tidak pernah menghambat kemajuan teknologi. Fiqh Muamalah justru hadir sebagai instrumen perlindungan konsumen (<em>hifzh al-mal</em>) agar transaksi digital membawa kemaslahatan dan keberkahan, bukan eksploitasi bagi pihak yang bertransaksi.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Fiqh Digital - Tugas Pembelajaran Berbasis TIK. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
